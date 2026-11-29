@@ -1,30 +1,19 @@
-
 # Lab 13 Reflection
 
 ## What I Learned
-
-This lab helped me understand how much goes into estimating the cost of a data curation program. Before this project, I probably would have focused mostly on salaries, software, and infrastructure. Building the three-year model made me think about costs that are easier to overlook, such as maintenance, rework, coordination, training, and quality assurance.
-
-I also learned that a business case needs to explain more than how much a program costs. It needs to show who benefits, what problem the program addresses, and what results would justify the investment.
+This lab made me realize how complex the process of estimating the costs of a data curation program is. It forced me to consider many factors in addition to salaries, software, and infrastructure. It also led me to think about the less apparent costs such as maintenance, rework, coordination, training, and quality assurance. The lab also showed me the importance of describing who and how a data curation program will benefit, what problem it will solve, and why its results will be worth the investment in a business case.
 
 ## Challenges and Findings
+One of the challenges I faced was estimating the costs of a hypothetical university program without access to actual university cost estimates, quotes, or salary information. I had to estimate the costs based on assumptions about how many staff members the university would hire, how much the university would pay for various services and software, and so on.
 
-One of the more challenging parts was estimating costs for a hypothetical university program without having actual institutional quotes or confirmed salary figures. I had to make assumptions about staffing, vendor services, software, and other expenses and document how I arrived at those estimates.
+One of the most interesting findings for me was that the cost of maintenance is significantly higher in the years following the initial build year. The first year is spent setting up the program, but subsequent years will also require many people and a lot of work, from keeping the data updated to monitoring the program and making adjustments as needed. It’s clear to me why the cost estimate should cover the entire life of the program, not just the initial implementation.
 
-One finding that stood out was how much maintenance costs increase after the initial build year. The first year involves setting up the program, but the following years still require staff time, data refreshes, monitoring, and updates. This reinforced why a cost estimate should cover the full life of a program rather than just its initial implementation.
-
-I also found that the financial case depends on assumptions about student retention and advisor time savings. The program may look worthwhile on paper, but its actual value would depend on whether advisors can act on the alerts and whether those interventions help more students stay enrolled.
+I also found that the financial case for the program is based on a few assumptions, such as the increased student retention rate and the time that the program would save advisors. The actual value of the program depends on whether advisors will be able to take advantage of the alerts and whether their actions will result in increased retention.
 
 ## What I Would Improve
+If I had the opportunity to continue working on this project, I would replace some of the cost estimates with actual information about salaries and quotes from vendors and other service providers as well as the university’s actual costs. I would also test some of the assumptions behind the financial case, such as the increase in student retention the program is expected to yield.
 
-If I continued this project, I would replace more of the estimated figures with actual salary information, vendor quotes, and institutional operating costs. I would also want to test the assumptions behind the projected student retention benefits.
-
-I would improve the business case by including measured results from an initial pilot before requesting funding for the remaining years. This would make it easier to evaluate whether the program is delivering enough value to justify its ongoing cost.
-
-I would also develop more detailed scenarios for different levels of student retention and program adoption so decision makers could better understand the financial risks.
+I would also improve the business case by including some results from an initial program build before asking for funding for the remaining years. This would help the university evaluate whether the program is yielding enough value to make the cost worth it. I would also include scenarios for a range of student retention and adoption levels so that the university could better assess the financial risks of the program.
 
 ## Professional Relevance
-
-This project helped me understand that data professionals need to be able to explain and defend the financial side of their work. A technically useful data program still needs funding, staffing, maintenance, and support from decision makers.
-
-Being able to estimate costs, document assumptions, identify risks, and communicate the value of a program to a non-technical audience is an important professional skill. It also showed me why data quality and maintenance should be treated as ongoing investments rather than one-time expenses.
+This project gave me a better idea of how important it is for data professionals to be able to understand and explain the financial aspects of their jobs. A data curation program might be very useful from a technical standpoint, but it still needs to be funded and staffed, and the university needs to decide to allocate resources to the program. Understanding how to estimate costs, to explain the rationale behind the estimates and assumptions, to assess financial risks, and to communicate the value of a program to a non-technical audience is an important professional skill. It also helped me see how important it is to treat data quality and maintenance as ongoing investments rather than one-time expenses.
