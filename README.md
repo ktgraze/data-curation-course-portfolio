@@ -1,5 +1,5 @@
 
-# Data Curation & AI Portfolio
+# Katherine Stanton's Data Curation & AI Portfolio
 
 A collection of projects exploring data curation, data quality, AI data preparation, retrieval systems, governance, and responsible AI development.
 
