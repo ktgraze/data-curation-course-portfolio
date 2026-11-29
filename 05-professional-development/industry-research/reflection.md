@@ -1,28 +1,6 @@
-
 # Industry Research Reflection
 
-## What I Learned
-
-This assignment helped me connect data curation to an industry I am interested in working in: electric and autonomous vehicles. I learned how many different types of sensors contribute to the data used by autonomous driving systems, including cameras, LiDAR, radar, GPS, and other vehicle sensors.
-
-I also learned how valuable proprietary driving data can be. A company with a large fleet of vehicles can collect real-world driving information at a scale that would be difficult for competitors to reproduce.
-
-## Challenges and Findings
-
-One of the most interesting parts of this research was looking at Tesla's data advantage. The amount of driving data collected through its vehicle fleet helps explain why data can be a competitive asset rather than simply something an organization stores.
-
-I also found it useful to examine the XPENG job posting. Even though the position was senior-level, its responsibilities gave me a clearer picture of what data curation work looks like in the autonomous vehicle industry. Dataset lifecycle management, pipeline development, quality evaluation, annotation, and governance all play a role.
-
-Another important finding was the tension between collecting useful vehicle data and protecting privacy. Organizations may have valuable information that they cannot or do not make publicly available.
-
-## What I Would Improve
-
-If I repeated this assignment, I would research more organizations in the EV/AV industry and compare how they collect, manage, and use vehicle data. I would also look for more detailed information about the actual data pipelines and quality processes used in autonomous driving development.
-
-I would also investigate more job postings at different experience levels. This would help me better understand which skills are expected for entry-level positions and which are typically developed through professional experience.
-
-## Professional Relevance
-
-This assignment helped me connect the work of a data curator to a field that interests me professionally. Autonomous vehicle development depends on large amounts of sensor data, and the quality of that data can affect how well models perform and how safely systems operate.
-
-It also helped me recognize that data curation involves more than technical skills. Data quality, privacy, governance, and the ability to maintain reliable data pipelines are all important parts of developing AI systems.
+Through this assignment, I gained a better understanding of how the data curation role relates to an industry I am interested in, which is electric and autonomous vehicles. I have discovered that autonomous driving systems use many sensors to gather data, such as cameras, LiDAR, radar, GPS, and other vehicle sensors. It is also important to note that data collected from autonomous driving, especially proprietary data, is valuable, and a company with a fleet of autonomous vehicles can collect information on the real-world driving of vehicles, which cannot be easily replicated by competitors.
+The most interesting part of this research for me was learning about the data advantage Tesla has due to the amount of driving data they collect through their fleet. Additionally, I found it useful to check out the XPENG job posting. While it was for a senior position, I learned about what the work of a data curator in the autonomous vehicles industry includes: dataset life cycle management, developing data pipelines, evaluating data quality, data annotation, data governance, and more. Lastly, an important point to make is that collecting data from autonomous vehicles to improve them can come in conflict with privacy concerns. A company may have valuable data but is unable or unwilling to make it public.
+If I had to do this assignment again, I would have researched additional organizations in the electric vehicle (EV)/autonomous vehicle (AV) industry, comparing their approach to collecting, managing, and using data from their vehicles. I would also seek to understand the details about the data pipelines and data quality processes that are used in the development of autonomous vehicles. Lastly, I would also research additional job postings in the EV/AV industry at various levels of seniority, as this would help me understand the skills that are expected for a data curator position at entry-level and those that are developed through experience.
+This assignment helped me relate the work of a data curator to an industry I am interested in working in. Autonomous vehicles rely on large amounts of sensor data, and the quality of this data can impact the effectiveness of AI models and the safety of the autonomous vehicles. Additionally, I learned that data curation is about more than just the technical skills. Data quality, privacy, governance, and the ability to build and maintain data pipelines are all vital in the development of AI systems.
