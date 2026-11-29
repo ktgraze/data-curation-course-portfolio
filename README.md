@@ -80,7 +80,7 @@ Specific tools and dependencies are documented in the individual project folders
 ## Repository Structure
 
 ```text
-data-curation-portfolio/
+data-curatio-course-portfolio/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
