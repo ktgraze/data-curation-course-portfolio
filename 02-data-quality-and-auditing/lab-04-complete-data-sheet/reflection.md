@@ -1,40 +1,16 @@
+# Reflection: Lab 04 - COMPAS Dataset Audit Essay
 
-# Reflection: Lab 04 — COMPAS Dataset Audit
+This assignment was an excellent opportunity to think about the importance of researching the history and context of a dataset, especially one containing sensitive information about people.
 
-## What I Learned
-
-This assignment helped me understand how important it is to examine the history and context of a dataset, especially when it contains sensitive information about people.
-
-I learned that understanding a dataset requires more than knowing its columns and row count. It is also necessary to investigate how the information was collected, what was excluded, how the data was processed, and what decisions the data might influence.
-
-The COMPAS dataset was particularly interesting because it was assembled to investigate an existing algorithm used in the criminal justice system. It demonstrated how automated risk assessments can have serious consequences for individuals.
+I have learned that in order to understand a dataset, it is not enough to merely look at its columns and row count. It is also necessary to investigate how this information was collected, what was excluded, how it was processed, and what decisions can be influenced by this data. The COMPAS dataset was particularly interesting since it was assembled in order to research the existing algorithm used in the criminal justice system, and thus represents a real-life situation where automated risk assessments have serious consequences for real people.
 
 ## Challenges and Findings
+A very important aspect of this dataset audit was tracing the history of processing that has been done on the original dataset. The ProPublica team has reduced the original number of records by filtering the data, and removing cases where a single individual had been screened multiple times. In addition, they combined the information from COMPAS with the criminal history and incarceration information collected from other public sources. Another important finding was that the COMPAS dataset contains sensitive information about the people in question, including their names, dates of birth, race, sex, criminal history, and future arrest outcomes.
 
-One important part of this audit was tracing the processing history of the dataset.
-
-ProPublica reduced the original records through filtering, removed multiple screenings for the same individual, and combined COMPAS records with criminal history and incarceration information from other public sources.
-
-I also found that the dataset contained sensitive information, including names, dates of birth, race, sex, criminal history, and future arrest outcomes.
-
-Another important finding was that the dataset was limited to Broward County, Florida, and reflected a specific historical period. It would therefore be misleading to generalize its findings to criminal defendants across the United States today.
-
-The licensing investigation also demonstrated that publicly accessible data does not necessarily have an unrestricted license. ProPublica's Standard Terms of Use included restrictions that needed to be considered before reuse.
+It was also important to see that this dataset only pertains to the Broward County of Florida at a certain time in history. Therefore, one should be careful not to generalize the findings of this dataset to criminal defendants across the United States at the present time. In addition, the investigation of the dataset’s license taught me that just because data is publicly accessible, it does not necessarily mean that it has an unrestricted license. For instance, ProPublica’s Standard Terms of Use contained certain restrictions to the use of the data.
 
 ## What I Would Improve
-
-If I continued this audit, I would investigate the dataset's licensing conditions further and attempt to obtain clarification about the specific terms that apply to the COMPAS analysis dataset.
-
-I would also examine the processing steps in greater technical detail by reproducing some of ProPublica's filtering and analysis using the original raw data.
-
-This would provide a better understanding of how the processing decisions affected the final dataset and its representation of different groups.
+If I had the opportunity to continue this dataset audit, I would have investigated the licensing conditions of this dataset further, and attempted to get clarification on the specific license terms for the COMPAS analysis dataset. In addition, I would have examined the dataset processing steps in greater technical detail, perhaps reproducing some of the work done by ProPublica, such as data filtering and data analysis, with the original raw data. I believe this would have given me a better understanding of how the processing has affected the final dataset and its representation of different groups of people.
 
 ## Professional Relevance
-
-This project reinforced that data quality and responsible AI development are closely connected.
-
-A dataset can be useful for research while still being inappropriate for a real-world application. This is especially important when automated systems influence decisions about people's freedom, opportunities, or access to services.
-
-Understanding consent, privacy, representation, provenance, and licensing is essential when working with sensitive datasets.
-
-The COMPAS audit demonstrated that responsible data curation involves asking not only whether data can be used, but also whether it should be used for a particular purpose.
+This project has taught me that data quality and responsible AI development are closely linked. A dataset can be very useful for research purposes, but still not be suitable for a certain real-world application. This is especially true for cases where automated systems have a very real impact on people’s freedom and opportunities. I have found that consent, privacy, and representation, as well as provenance and licensing, are essential aspects of dealing with sensitive datasets. This dataset audit of COMPAS has served as an excellent example of responsible data curation.
