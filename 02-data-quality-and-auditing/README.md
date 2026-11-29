@@ -3,7 +3,7 @@
 
 ## Overview
 
-This section contains projects focused on evaluating dataset quality, identifying problems that can affect AI applications, and developing strategies for improving data reliability. The projects examine completeness, validity, consistency, representation, and other dimensions of data quality.
+This section contains projects focused on evaluating dataset quality, identifying problems that can affect AI applications, and developing strategies for improving data reliability. The projects examine data profiling, extraction accuracy, completeness, validity, consistency, representation, and remediation.
 
 ## Projects
 
@@ -19,6 +19,12 @@ Evaluates a sample of New York City taxi trip data using multiple data quality d
 
 **Focus areas:** Data profiling, completeness, validity, consistency, representation, remediation, and quality assessment.
 
+### 3. Lab 06 — Small Extraction Pipeline
+
+Builds and evaluates a small extraction pipeline using manually collected job postings. Examines how rule-based extraction performs when source documents do not follow consistent formatting and evaluates the accuracy of the extracted fields.
+
+**Focus areas:** Data extraction, regular expressions, structured output, transformation, and pipeline evaluation.
+
 ## Learning Outcomes
 
 Together, these projects demonstrate the ability to:
@@ -26,5 +32,6 @@ Together, these projects demonstrate the ability to:
 - Evaluate datasets using structured quality dimensions.
 - Identify missing, invalid, inconsistent, and duplicate records.
 - Recognize representation gaps and potential sources of bias.
+- Evaluate the accuracy of automated data extraction.
 - Develop practical data remediation recommendations.
 - Explain how data quality limitations affect downstream AI applications.
