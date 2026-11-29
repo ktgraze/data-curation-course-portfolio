@@ -1,37 +1,15 @@
-# Reflection: Lab 03 — Compare Three Repositories for One Task
+# Reflection: Lab 03 – Comparing Three Repositories for a Single Task
 
-## What I Learned
+## My Learning
+The purpose of this assignment was to demonstrate that a good choice of a dataset goes beyond just being relevant to the task. Even repositories having information on the same topic could have very different licensing, provenance, quality, and coverage as well as maintenance. In this assignment I also learned the importance of the type of repository. For instance, repositories from governments, academic institutions and community-driven datasets may have different methods for documentation and maintenance.
 
-This assignment helped me understand why selecting a dataset involves more than finding information that appears relevant to a project.
-
-Three repositories can contain data about the same subject but differ significantly in licensing, provenance, quality, coverage, and maintenance.
-
-I also learned that the type of repository matters. Government, academic, and community-driven sources can each provide useful data, but their documentation and maintenance practices may differ.
-
-## Challenges and Findings
-
-One of the most important parts of this comparison was evaluating the reliability and history of each dataset.
-
-The EPA AirData/AQS repository stood out because it provides extensive documentation about its monitoring system, quality assurance, and audits. Its historical coverage and regular update schedule also made it a stronger candidate for a prediction task that could depend on current information.
-
-The UCI dataset had clearly documented provenance and licensing, but its missing values and limited geographic and temporal coverage were important limitations.
-
-The Kaggle dataset offered broader geographic coverage than the UCI dataset, covering 26 cities in India. However, the lack of a clearly documented transformation history made it more difficult to establish confidence in the data's provenance.
-
-This comparison reinforced that a dataset can be openly licensed and still have limitations that affect whether it is appropriate for a particular application.
+## Challenges and Lessons Learned
+In comparing the datasets, an important aspect was to see what their provenance and reliability were.
+One of the repositories was EPA’s AirData/AQS repository. What made this repository stand out for me was the amount of information provided about their data monitoring, quality assurance and audits. Another positive point was its long historical coverage as well as how often the dataset was updated. These features made this dataset a good candidate to be used for a prediction task which may require up-to-date information.
+The UCI dataset had good provenance and licensing information, but had many missing values and did not cover many geographic areas or time periods. The Kaggle dataset covered a broader geographic area than the UCI dataset, with 26 different cities in India. However the Kaggle dataset did not have its transformation history clearly documented. This made it hard to be confident about the provenance of the Kaggle dataset. Overall, this exercise re-enforced my understanding that even if a dataset is openly licensed it may still have drawbacks for certain applications.
 
 ## What I Would Improve
+If I were to extend this exercise further, I would like to explore the EPA data itself in more detail. I’d like to see how the monitoring is performed across different locations, and if the frequency of monitoring as well as methods of measurement differ from location to location. I would like to explore the kind of pre-processing needed to make the data consistent. I would also like to assess whether or not this dataset is appropriate for performing the next-day classification task I had in mind.
 
-If I continued this evaluation, I would investigate the actual structure and contents of the EPA data in more detail.
-
-In particular, I would examine how monitoring frequency and measurement methods vary across locations and determine what preprocessing would be needed to make the data consistent.
-
-I would also evaluate whether the available measurements support the intended next-day classification task. A repository can be a strong data source overall without necessarily containing every feature needed for a specific predictive model.
-
-## Professional Relevance
-
-Choosing an appropriate data source is an important part of building reliable AI systems. Poor provenance, incomplete records, inconsistent measurements, or outdated information can affect the quality of downstream analysis and model performance.
-
-This assignment demonstrated the importance of evaluating data before using it. Rather than choosing a repository based only on subject matter or availability, I compared the evidence behind each source and made a recommendation based on the needs of the intended application.
-
-The process is relevant to AI development because data sourcing and evaluation establish the foundation for later stages of data preparation, model training, and deployment.
+## Relevance to Professional Domain
+As an AI professional it is important to choose good sources of data. The data might have poor provenance or have missing or inconsistent values which would make it difficult to use for our intended analysis. This would also affect the performance of any model which is based on that dataset. This assignment provided an example of the importance of evaluating a dataset before using it. Instead of choosing a dataset based on what it covers, I chose a dataset based on evidence about the dataset, and made a recommendation of which dataset to use for a particular application. This process is relevant to AI because choosing and evaluating a source of data is the first step in the process of preparing data for training and using a model.
