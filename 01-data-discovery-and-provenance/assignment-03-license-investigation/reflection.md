@@ -1,40 +1,9 @@
+# Reflection: Assignment 03 – License Detective Essay
 
-# Reflection: Assignment 03 — License Detective
+The most important lesson I learned during this investigation is that while finding a license for a given dataset is not always a sufficient way to understand if the data can be used in a given context. Specifically, a license might be present on the repository but may only apply to the software or the associated documentation, but not to the actual dataset. Furthermore, it is important to think about the origin of the data itself and if there are any restrictions related to the licensing of the original source materials. This investigation also showed me that sometimes, investigating a license requires following a chain of sources and is not necessarily limited to the main page of the dataset download itself.
 
-## What I Learned
+The biggest challenge in this investigation was the contradictory licensing information regarding HateXplain . In particular, the GitHub repository for HateXplain shows that it is covered by an MIT license, but the language in that license is focused on software and documentation. Meanwhile, the dataset for HateXplain hosted on Huggingface shows that it is licensed under a CC BY 4.0 license. In neither case, however, did I find it clearly established that either license applied to the contents of the dataset in its entirety. Furthermore, when following the source of the data, I found that the HateXplain documentation referred to data collected from Gab , and the original research from Mathew et. al gave more details on the collection process. However, I could not find a clear license regarding the original posts. This investigation shows that licensing can be a complicated topic, and even when it seems to be clear on the repository itself, it may not always be clear in reality.
 
-This investigation helped me understand that identifying a license associated with a dataset is not always enough to establish that the data can be used for a particular purpose.
+Given a chance to continue this investigation, I would first try to get in contact with the authors of the dataset and inquire about whether the MIT and CC BY 4.0 licenses were intended to cover all the data in the dataset. In addition, I would also look more into the licensing and terms surrounding the original source of the data. Furthermore, in a commercial setting, I would document this information and get it legally reviewed in order to determine whether or not the dataset was safe to use. In this case, it would not be enough to simply rely on the license on the repository because of the ambiguity with the scope of the licenses.
 
-A repository may display a license, but that license might apply only to the software or documentation rather than the underlying dataset. It is also important to consider where the data originated and whether the original source material has its own licensing restrictions.
-
-I learned that licensing investigations sometimes require following a chain of sources rather than relying on the dataset's primary download page.
-
-## Challenges and Findings
-
-The most significant challenge was the conflicting licensing information surrounding HateXplain.
-
-The GitHub repository displayed an MIT license, but the wording referred to software and associated documentation. Meanwhile, the Hugging Face dataset was labeled CC BY 4.0.
-
-I could not establish that either license explicitly covered all of the underlying dataset content.
-
-Tracing the data back to its original sources introduced additional questions. The HateXplain documentation referenced posts collected from Gab, and the original Mathew et al. research described the collection process. However, I did not find a clear license for the original posts.
-
-This demonstrated how licensing uncertainty can extend beyond the repository where a dataset is currently hosted.
-
-## What I Would Improve
-
-If I continued this investigation, I would attempt to obtain direct clarification from the dataset authors regarding the intended scope of the MIT and CC BY 4.0 licenses.
-
-I would also investigate the licensing and terms associated with the original source material more thoroughly.
-
-For a commercial application, I would document the findings and require legal review before approving the dataset for use. A repository's license label should not be treated as sufficient evidence when the scope of the license is unclear.
-
-## Professional Relevance
-
-Licensing and provenance are important considerations when selecting data for AI development, particularly when a model or product is intended for commercial use.
-
-Using a dataset without understanding its licensing conditions can create legal and operational risks for an organization.
-
-This project reinforced the importance of investigating data sources, documenting uncertainty, and knowing when a dataset should not be approved for use until additional questions have been resolved.
-
-It also demonstrated that responsible data curation involves more than evaluating technical quality. Legal permissions and the history of the underlying data are part of determining whether a dataset is appropriate for an AI application.
+Licensing and data provenance is one of the most important considerations in the data used to develop AI applications, especially if they are being used commercially. If a given dataset is used without proper consideration of its license, this can lead to many problems for the organization. The main lesson I have learned from this project is that it is important to investigate data sources properly, document the findings, and to be able to determine if a particular dataset is not safe to use. This project has shown me that proper curation of data goes beyond only the technical aspects of the data itself; it is also important to consider the legal aspects of its permissions and the provenance of the data itself in order to make it suitable for use in an AI application.
