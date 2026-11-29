@@ -1,31 +1,14 @@
-
-# Assignment 02: FAIR and Open Memo — Reflection
+# Assignment 02: FAIR and Open Memo – Reflection Essay
 
 ## What I Learned
-
-This assignment helped me understand that FAIR data and open data are not the same thing. Before working through the assignment, it was easy to think of accessibility as meaning that data should be available to everyone. However, sensitive information can remain restricted while still following FAIR principles.
-
-The employee performance review example helped demonstrate how data can be discoverable, accessible to authorized users, consistently structured, and reusable without making confidential records publicly available.
+The assignment taught me that FAIR data and open data are two different things. Previously, I would have thought that the accessibility principle meant that all data should be accessible to anyone. However, even sensitive data can be FAIR without being fully available to everyone. The example of employee performance reviews showed how data could be discoverable and accessible to authorized users and also consistent and reusable, yet not available to the public.
 
 ## Challenges and Findings
-
-The main challenge was explaining how each FAIR principle could apply to a dataset containing sensitive employee information.
-
-I had to distinguish between making information accessible to authorized users and making it openly available to the public. For example, a data catalog can describe a dataset without revealing confidential employee information, while a secure portal can provide access to approved personnel.
-
-I also identified two improvements that could strengthen the dataset's FAIR practices without expanding access. Adding rating-scale version history would provide historical context and improve consistency, while an access log would help monitor and document who accesses the records.
+The main challenge that I encountered during this assignment was explaining how I would apply FAIR principles to a dataset containing sensitive information. I had to explain how the data would be accessible to authorized users while not being openly accessible. A data catalog could be used to make the dataset discoverable without giving anyone access to the confidential employee data. Additionally, the data could be accessible through a secure portal to allow authorized personnel to access it. I also thought of two ways that the dataset could become more FAIR without making it more accessible. First, keeping version history for the rating scale would make the dataset more consistent and allow users to better understand historical data. Second, implementing an access log would also help users keep track of who is accessing the data.
 
 ## What I Would Improve
-
-If I developed this proposal further, I would provide more detail about how the organization would implement and maintain the rating-scale version history and access log.
-
-I would also establish procedures for reviewing access logs and managing changes to the rating scale. These procedures would help ensure that the improvements remain useful over time and support consistent data management.
+If I were to improve my proposal, I would add additional details about how I would implement and maintain a version history for the rating scale, as well as how the access log would be used. In addition, I would describe procedures for reviewing access logs and changing the rating scale to make sure the proposed improvements are effectively utilized.
 
 ## Professional Relevance
-
-This assignment reinforced that data accessibility must be considered alongside privacy, security, and governance requirements.
-
-In AI and data-related work, not every useful dataset should be publicly available. Organizations need to make data discoverable and usable by the appropriate people while protecting information that should remain confidential.
-
-Understanding the distinction between FAIR and open data is important when evaluating datasets for responsible use in business and AI applications.
+This assignment made me realize that data accessibility should be considered in the context of other data management considerations such as privacy, security, and governance. In AI and other data-related fields, not all datasets that have potential usefulness should be made publicly available. Organizations should make sure that datasets are available to the right people without compromising on confidentiality. Understanding the difference between FAIR and open data is important when considering datasets for usage in business and AI applications.
 
