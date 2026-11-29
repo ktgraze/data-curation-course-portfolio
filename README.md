@@ -5,15 +5,15 @@ A collection of projects exploring data curation, data quality, AI data preparat
 
 ## About This Portfolio
 
-This portfolio documents my work in data curation and AI through projects completed as part of **ITAI 3375: Curating DATA for AI Optimization** at Houston City College during Fall 2026.
+This portfolio documents my work in data curation and AI through projects completed as part of **ITAI 3375: Curating DATA for AI Optimization** at Houston City College during the Fall 2026 semester.
 
-The projects explore how data is discovered, evaluated, transformed, organized, and prepared for use in AI systems. They also examine the practical challenges involved in maintaining reliable datasets, building retrieval workflows, evaluating synthetic data, and making responsible decisions about data governance and quality.
+The course and ensuing projects explore how data is discovered, evaluated, transformed, organized, and prepared for use in AI systems. They also examine the practical challenges involved in maintaining reliable datasets, building retrieval workflows, evaluating synthetic data, and making responsible decisions about data governance and quality.
 
 My goal is to demonstrate not only how data can be prepared for AI applications, but also how to evaluate its limitations, document decisions, and understand the consequences of using it.
 
 ## Portfolio Overview
 
-The repository is organized into five categories based on the skills and concepts demonstrated in the projects.
+The repository is organized into five categories based on the skills and concepts demonstrated in the projects with each category folder containing a README quickly summarizing the folders contained within.
 
 | Category | Description |
 |---|---|
@@ -23,7 +23,7 @@ The repository is organized into five categories based on the skills and concept
 | [04 — Governance and Business](04-governance-and-business/) | Governance, privacy, compliance, cost modeling, and business decisions. |
 | [05 — Professional Development](05-professional-development/) | Industry research, job market analysis, and professional communication. |
 
-Each project folder includes a README describing the project, its methods, and findings, along with a reflection on what I learned and what I would improve.
+Additionally, each project folder includes a README describing the project, its methods, and findings, along with a reflection on what I learned and what I would improve.
 
 ## Featured Projects
 
