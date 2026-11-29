@@ -1,28 +1,31 @@
 
-# Quality Assurance Budget Reduction Reflection
+# Assignment 02: FAIR and Open Memo — Reflection
 
 ## What I Learned
 
-This assignment helped me understand that reducing a quality assurance budget does not necessarily mean reducing every quality check equally. When resources are limited, an organization needs to identify which checks are most important and prioritize the risks that could have the greatest consequences.
+This assignment helped me understand that FAIR data and open data are not the same thing. Before working through the assignment, it was easy to think of accessibility as meaning that data should be available to everyone. However, sensitive information can remain restricted while still following FAIR principles.
 
-I also learned how important it is to consider the people affected by data quality decisions. In the First-Year Early Alert Program, inaccurate student information could affect whether a student receives timely academic support.
+The employee performance review example helped demonstrate how data can be discoverable, accessible to authorized users, consistently structured, and reusable without making confidential records publicly available.
 
 ## Challenges and Findings
 
-The main challenge was finding a way to reduce manual reviews without removing the checks that protect important student information. I had to consider the risks of having less certainty about the accuracy of the dataset while still meeting the required budget reduction.
+The main challenge was explaining how each FAIR principle could apply to a dataset containing sensitive employee information.
 
-My approach was to reduce manual reviews of records that pass automated validation and repeated reviews of processes that have demonstrated stability. I proposed compensating with risk-based sampling and random sampling, while preserving identity matching, grade and enrollment validation, pre-launch validation, alert logic testing, and fairness reviews.
+I had to distinguish between making information accessible to authorized users and making it openly available to the public. For example, a data catalog can describe a dataset without revealing confidential employee information, while a secure portal can provide access to approved personnel.
 
-I also found that a reduction strategy needs a way to respond when problems begin to appear. The trigger-based escalation policy was important because it gives the organization a reason to increase scrutiny when incorrect alerts, record mismatches, or recurring problems become more common.
+I also identified two improvements that could strengthen the dataset's FAIR practices without expanding access. Adding rating-scale version history would provide historical context and improve consistency, while an access log would help monitor and document who accesses the records.
 
 ## What I Would Improve
 
-If I developed this proposal further, I would establish measurable thresholds for the escalation triggers. For example, I would define how many incorrect alerts or identity mismatches should trigger additional review.
+If I developed this proposal further, I would provide more detail about how the organization would implement and maintain the rating-scale version history and access log.
 
-I would also want to estimate the time and cost associated with each QA activity. That would make it easier to demonstrate how the proposed reductions achieve the required savings while preserving the most important controls.
+I would also establish procedures for reviewing access logs and managing changes to the rating scale. These procedures would help ensure that the improvements remain useful over time and support consistent data management.
 
 ## Professional Relevance
 
-This assignment helped me understand that data quality decisions are also business and governance decisions. A reduction in QA can affect the reliability of a system and the people who depend on its information.
+This assignment reinforced that data accessibility must be considered alongside privacy, security, and governance requirements.
 
-As someone pursuing a career in AI and data-related work, I need to understand how to balance cost, operational efficiency, data quality, and responsibility. This project reinforced that protecting sensitive information and maintaining reliable data should remain priorities even when budgets are limited.
+In AI and data-related work, not every useful dataset should be publicly available. Organizations need to make data discoverable and usable by the appropriate people while protecting information that should remain confidential.
+
+Understanding the distinction between FAIR and open data is important when evaluating datasets for responsible use in business and AI applications.
+
