@@ -13,7 +13,7 @@
 | Course Topic | Related Portfolio Projects |
 |---|---|
 | Data curation and business value | Lab 02 — FRA Business Assessment; Industry Research |
-| FAIR principles and open data | Lab 02 — FRA Business Assessment; Assignment 03 — License Detective |
+| FAIR principles and open data | Lab 02 — FRA Business Assessment; Assignment 02 — The FAIR and Open Memo |
 | Data provenance and licensing | Lab 02 — FRA Business Assessment; Lab 04 — COMPAS Dataset Audit; Lab 07 — Dolly Dataset Audit |
 | Data quality and validation | Lab 04 — COMPAS Dataset Audit; Lab 05 — Taxi Data Quality Audit; Lab 06 — Small Extraction Pipeline |
 | Schema design and data transformation | Lab 06 — Small Extraction Pipeline |
