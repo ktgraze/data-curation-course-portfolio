@@ -1,16 +1,29 @@
 
 # Lab 08 Reflection
 
-This lab was one of the more interesting projects because I got to build and test a small knowledge base rather than just examine an existing dataset. I worked with official ROS 2 documentation and compared different ways of breaking the documents into chunks and retrieving information from them.
+## What I Learned
 
-One thing I learned was how much chunking can affect retrieval. I compared fixed-size chunks with section-based chunks that followed the documentation's headings and preserved code blocks. The section-based approach split fewer code blocks and performed better with hybrid search. This made sense once I saw how much technical information depends on the surrounding explanation and code. Simply dividing everything into equal word counts can separate information that belongs together.
+This lab helped me understand how the way documents are prepared and divided can affect the performance of a retrieval-augmented generation (RAG) system. I built a small knowledge base using official ROS 2 documentation and compared fixed-size chunking with section-based chunking.
 
-I also found that keyword and vector search have different strengths. Vector search was useful when a question was phrased differently from the documentation, while keyword search worked well for exact commands and technical identifiers. Hybrid search was generally more consistent, but combining the two methods did not always improve the results. In some cases, it actually pushed a useful result farther down the ranking.
+I learned that keyword search and vector search have different strengths. Vector search can find relevant information when a question is phrased differently from the documentation, while keyword search is useful for exact commands and technical identifiers. Combining the two through hybrid search generally made retrieval more consistent, although it did not always produce better results.
 
-The biggest surprise was that retrieving the correct information did not necessarily mean the language model would give the correct answer. Qwen2.5-0.5B-Instruct sometimes ignored or misinterpreted passages that had already been retrieved. It also invented commands when questions asked about topics that were not covered in the documentation. This showed me that a RAG system does not automatically prevent hallucinations. The retrieval process and the language model both need to be evaluated.
+## Challenges and Findings
 
-I also found it useful to write my evaluation questions before building the knowledge base. Grouping them by the types of problems I wanted to test made it easier to identify why retrieval failed. Reviewing the misses manually was important too, because two of the apparent failures were actually scoring errors rather than retrieval problems.
+One of the biggest findings was how much chunking affected retrieval. The section-based approach preserved headings and code blocks more effectively than fixed-size chunking. It also performed better with hybrid search, retrieving evidence for 17 of the 19 answerable questions, compared with 15 of 19 for fixed-size chunking.
 
-If I continued this project, I would try a larger answer model, add a reranker to the hybrid search process, and include more documentation for topics that were missing from my original collection. I would also expand the evaluation questions and test more configurations.
+I was also surprised by how often the language model gave an incorrect answer even when the retrieval system found relevant documentation. Qwen2.5-0.5B-Instruct sometimes misunderstood the retrieved information and even invented commands when the documentation did not contain an answer. This showed me that retrieving relevant information does not guarantee that a RAG system will produce a correct response.
 
-Overall, this lab helped me understand that building a useful knowledge base involves more than putting documents into a vector database and connecting a language model. The way documents are prepared, divided, searched, and used to generate answers all affect how reliable the final system will be.
+Another useful finding was that two apparent retrieval failures were actually scoring errors. Reviewing the results manually helped me distinguish problems with the evaluation process from problems with the retrieval system itself.
+
+## What I Would Improve
+
+If I continued this project, I would test a larger language model and add a reranker to the hybrid search process. I would also expand the documentation to include topics that were missing from my original collection, such as actions, bag playback, and parameters.
+
+I would create a larger evaluation set and test more configurations. I would also correct or remove documentation summaries that contained outdated or conflicting commands, since inaccurate source material can affect the answers even when retrieval works as expected.
+
+## Professional Relevance
+
+This lab gave me practical experience with several parts of building a RAG system, including document preparation, chunking, embeddings, keyword retrieval, hybrid search, and answer evaluation. These are useful skills for developing AI systems that work with technical documentation and other specialized knowledge sources.
+
+It also reinforced that a reliable AI application needs more than a language model connected to a collection of documents. The quality of the source material, retrieval process, and answer generation all need to be evaluated.
+
