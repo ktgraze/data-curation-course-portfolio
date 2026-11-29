@@ -1,30 +1,19 @@
-
 # Lab 09 Reflection
 
 ## What I Learned
-
-This lab helped me understand how much work goes into creating a reliable labeling process for an AI system. I learned that annotation guidelines need to be specific enough for different people to apply them consistently, especially when comments fall into gray areas. It is not enough to define what counts as toxic. The guidelines also need examples of what does not count and clear instructions for what reviewers should do when they are unsure.
-
-I also learned how important pilot testing is before scaling a labeling project. Testing a small group of comments helped me find problems in the guidelines before they could affect a much larger dataset.
+This lab taught me a lot about the effort it takes to create a labeling process that will produce reliable labels for an AI system. It also helped me understand the need for very specific annotation guidelines. This is particularly important when attempting to consistently label edge case comments. In addition to explaining what qualifies as toxic, the guidelines should also explain what does not, and include instructions for what to do when the labeler is uncertain about the comment.
+I also learned the importance of conducting pilot tests before scaling up a labeling project. It was essential to see how the guidelines were working by trying them out on a small set of comments before scaling it up.
 
 ## Challenges and Findings
-
-The biggest challenge was writing rules that could handle the many ways toxic comments can be expressed. Some comments were straightforward, but others involved sarcasm, quoted insults, identity references, or indirect attacks. My first version of the guidelines did not cover all of these situations.
-
-During the 25-comment pilot, 8 comments were escalated, which was 32% of the sample. I also found that only 1 of the 8 escalations included the required note. This showed me that simply telling reviewers to document their uncertainty was not enough. I revised the guidelines and proposed making the note a required field in the labeling tool.
-
-Another important finding was that the pilot could not measure agreement between reviewers because I was the only person available to label the comments. Comparing my labels with the dataset's crowd toxicity scores gave me a useful reference, but it did not prove that my labels or the crowd labels were correct.
-
-The cost estimate was also more complicated than I initially expected. I had to account for double labeling, adjudication, guideline development, training, and reviewer time. I also identified quality-control costs that were not included in the original spreadsheet estimate.
+The biggest challenge of this project was creating a set of labeling rules that worked for all types of toxic comments. Toxic comments can be expressed in a lot of different ways, such as sarcasm, insults quoted, mentioning identities, indirect attack, etc. I found that the first version of my guidelines didn't cover all edge cases.
+During the pilot test on 25 comments, I found that 8 comments (32%) were escalated. This is very high, but it did show me where the gaps in my guidelines were. I also found that out of the 8 escalated comments, only 1 of them had a note added as I had requested. This shows that asking labelers to write a note when they are unsure about their labels is not sufficient. I updated the guidelines and have proposed the addition of a note to the label as a requirement in the labeling tool.
+An important thing I learned from the pilot test was that it is not possible to assess the agreement between labelers as I was the only one available to label the comments. It was helpful to compare the results of my labeling with the crowd toxicity scores from the dataset, but it doesn't provide any information about whether the labels were correct, either my labels or the crowd labels.
+I also found it was not as straightforward as I expected to estimate the cost of the labeling project. I had to take into account the cost of double labeling and adjudication, in addition to the guideline writing, labeler training, and the time it would take them to label. I also found there are some costs associated with quality control that were not included in the spreadsheet cost estimate.
 
 ## What I Would Improve
-
-If I continued this project, I would test version 0.2 with two or three independent reviewers before using it at scale. I would want to see whether the revised edge cases actually reduce escalations and whether different reviewers interpret the rules consistently.
-
-I would also complete a second labeling pass to check my own consistency and expand the pilot with more examples. The cost estimate could be improved by measuring actual reading and labeling time instead of relying on assumptions. I would also include platform setup, gold-standard items, and senior audits directly in the cost model.
+If I had continued with this project, the first thing I would do is test the 0.2 version of the labeling guidelines by using them to label comments with two or three independent labelers. This would allow me to see if my new edge cases in the guidelines actually help to reduce the number of escalated comments. It would also allow me to compare labels between labelers to see how consistent they are.
+Secondly, I would do a second labeling pass to see if I am consistent with my own labels. I would also like to expand the pilot labeling with more examples. Finally, the cost estimate could be improved by timing how long it takes me to read and label comments. This would give a better idea of how much time to include in the cost estimate. I would also like to include other costs into the estimate, such as the setup of the labeling platform, creation of gold standard items, and audits by senior labelers.
 
 ## Professional Relevance
-
-This project helped me understand that data quality depends on the people and processes used to create labels, not just the dataset itself. Poor guidelines or unrealistic production expectations can lead to inconsistent labels that affect the performance of an AI model.
-
-It also showed me that responsible AI development includes the working conditions of the people who prepare the data. Fair hourly pay, reasonable exposure limits, breaks, and support are important considerations when designing a labeling operation. These are practical responsibilities that data curators and AI teams need to consider when building systems that depend on human judgment.
+This project helped me to understand that the quality of data depends not only on the dataset but also on the people and processes used to generate the labels. If the labeling guidelines are poor or the expectations for labeling production are unrealistic, then the labels will likely be inconsistent and will affect the performance of the AI model.
+I also learned that the development of responsible AI involves considering the working conditions of the labelers, including their pay by the hour, limiting their exposure to harmful content, ensuring they take breaks, and providing them support. Data curators and AI teams have a responsibility to consider all these issues when creating a labeling operation.
