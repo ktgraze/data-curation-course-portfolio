@@ -1,28 +1,18 @@
-
 # Job Market Analysis Reflection
 
 ## What I Learned
-
-This assignment helped me understand how different data-related careers can vary depending on the industry and organization. I compared five positions and found that data curation skills are used in areas ranging from aerospace and healthcare to artificial intelligence, legal services, and energy.
-
-I also learned that job titles do not always tell the whole story. Some positions that do not have "data curator" in the title still involve data quality, governance, organization, and lifecycle management.
+This assignment provided a great learning opportunity for me to gain insight into the variability of careers in data science based on the industry and the organization. I analyzed a total of 5 positions and realized that the skillset in data curation is applicable to various domains including aerospace, healthcare, AI, legal services, and energy.
+Additionally, I learned that even if a job role does not mention ‘data curator’ in the title, it does not mean that it does not involve data quality, governance, organization, and management of data across its lifecycle.
 
 ## Challenges and Findings
-
-One of the more useful parts of this assignment was comparing the required skills in each job posting with the topics covered in the course. It helped me distinguish between skills I am already developing and those that would require additional study or practical experience.
-
-The Knowledge Management Data Steward position at Gibson Dunn had the closest connection to the course material. The Data Engineer position at Fervo Energy was the role I felt most suited for, even though it included several tools and technologies I had not worked with yet.
-
-I was particularly interested in the number of positions that expected experience with tools such as Spark, Databricks, Azure, and cloud data platforms. This showed me that understanding data concepts is important, but employers also want practical experience with the technologies used to implement them.
+I think one of the most useful takeaways from this assignment was comparing the skills required in these job descriptions to the material covered in the course. This allowed me to identify what skills I have already started developing and which ones I would need to invest in to acquire more knowledge and experience.
+The job role that was the most relevant to the course content was Knowledge Management Data Steward at Gibson Dunn, and the job role that I found most suitable for myself was Data Engineer at Fervo Energy. However, I noticed that this job required a few technologies that I have not yet had the chance to work with.
+Moreover, I found it interesting that a lot of these jobs required working knowledge of technologies such as Spark, Databricks, Azure, and cloud-based data technologies. This implies that not only is it important to possess the necessary knowledge of data-related concepts, but it is also crucial to have the hands-on experience of working with these technologies.
 
 ## What I Would Improve
-
-If I repeated this assignment, I would look at more entry-level and early-career positions. Several of the jobs I selected required advanced or senior-level experience, which made it harder to distinguish between skills expected when entering the field and skills developed later in a career.
-
-I would also spend more time identifying specific projects that could demonstrate the missing skills. For example, building a project with Azure, Power BI, or a cloud-based data pipeline would help me move beyond simply listing those technologies on a resume.
+If I were to take on this assignment again, I would do it with a focus on more entry-level and early career jobs. Some of the jobs I looked at for this assignment required advanced or senior-level experience, making it difficult to understand which skills are necessary at the entry level vs. which ones I would acquire over the course of my career.
+Additionally, I would spend more time on identifying projects that would help me acquire the skills that I am currently lacking. For instance, I could start a project in Azure, Power BI, or a cloud-based data pipeline to showcase this experience, rather than simply mentioning it on my resume.
 
 ## Professional Relevance
-
-This assignment gave me a more concrete idea of the skills I should continue developing as I work toward a career in data engineering and AI. It also helped me see the value of maintaining a portfolio that demonstrates practical experience rather than relying only on coursework.
-
-The Fervo Energy position stood out because it connected data engineering, data quality, governance, and cloud technologies. Those are areas I can continue building through projects and independent learning.
+I found this assignment very helpful in helping me understand what skills I need to focus on developing to prepare myself for a career in data engineering and AI. Moreover, it made me realize the importance of creating a portfolio that showcases the experience that I have gained in these areas, rather than simply listing the coursework I have completed.
+The job at Fervo Energy was very interesting to me, as it combines data engineering, data quality, and governance, as well as cloud technologies, which I can further develop through personal projects and other learning activities.
