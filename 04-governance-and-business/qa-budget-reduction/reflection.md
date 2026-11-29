@@ -1,28 +1,23 @@
-
-# QA Budget Reduction Reflection
+# QA Budget Reduction Reflection 
 
 ## What I Learned
+One thing I learned while working on this assignment is that the act of reducing the QA budget does not mean that we should reduce the most important quality checks. We need to consider what QA activities can be reduced without reducing the quality checks that prevent the most important issues.
 
-This assignment helped me understand that reducing a quality assurance budget does not necessarily mean removing the most important quality checks. It means deciding which activities can be reduced while protecting the checks that prevent the most serious problems.
-
-I learned that QA decisions need to consider more than data accuracy in general. In this scenario, errors involving student identity, grades, and enrollment could affect real students by causing incorrect alerts or delaying support from an advisor. That makes some checks much more consequential than others.
+Secondly, I learned that in making QA decisions, we need to think of more than just data accuracy in general. In this scenario, errors in information like student identity, grades, and enrollment could lead to errors in real students’ lives, such as incorrect alerts being generated or a delay in support from an advisor. For that reason, some quality checks are more important than others.
 
 ## Challenges and Findings
+My biggest challenge in working on this scenario was to determine which QA activities we could reduce without creating an unacceptable risk. I believed that we could reduce the number of manual reviews we performed on records that had already passed all automated QA checks, but that reducing QA activities that safeguard privacy or the quality of important academic information was not a good idea.
 
-The main challenge was deciding what could reasonably be reduced without creating unacceptable risks. Reducing manual reviews of records that already pass automated validation seemed like a more practical option than cutting checks that protect student privacy or verify important academic information.
+Another challenge I faced in working on the scenario was trying to figure out the consequences of reducing our QA. I believed that we could adopt risk-based sampling or random sampling in order to maintain some quality checks, but not as many as we had before. I wanted to make sure my memo would acknowledge the fact that by reducing the sampling, we would be taking on some amount of uncertainty, as opposed to stating that the new QA process would be just as good at reducing risk.
 
-I also had to think about what would happen after the reduction. Risk-based sampling and random sampling can help maintain some oversight, but they do not provide the same level of review as before. I wanted the memo to acknowledge that reduced sampling creates uncertainty rather than suggesting that the alternative process would eliminate all risk.
-
-Another important finding was the value of having clear warning signs that trigger additional review. An increase in incorrect alerts, identity mismatches, or reports from advisors could indicate that the reduced QA process needs to be adjusted.
+One of the most important things I found is that it is good to have clear indicators that would lead to further review if they appear. For example, if we start seeing a higher rate of incorrect alerts, identity mismatches, or complaints from advisors, it could be a sign that our reduced QA program needs to be adjusted.
 
 ## What I Would Improve
+I would improve my proposal by including details such as the percentage of records to sample in the new reduced QA program, or measurable thresholds that would trigger an escalation. I would also want to include a process for documenting the results of the reduced QA program in order for GTU to determine if it was working as intended.
 
-If I expanded this proposal, I would include specific sampling percentages and measurable thresholds for each escalation trigger. I would also establish a process for documenting the results of the reduced QA program so that GTU could determine whether the new approach was working as intended.
-
-I would want to compare error rates before and after the budget reduction and review whether certain types of records were becoming more likely to contain errors. This would help determine whether the reduced manual review was creating problems that needed additional attention.
+In addition to that, I would want to compare the error rate in each data field before and after the QA budget reduction. I would also want to see if certain types of records were more likely to contain errors. If that was the case, then our reduced manual review might be causing problems and need additional attention.
 
 ## Professional Relevance
+Through this assignment, I learned that data professionals sometimes have to make difficult decisions when working with limited resources. It is important to know which QA checks protect the most important data and to be able to communicate the associated risks of reducing QA oversight.
 
-This assignment showed me that data professionals sometimes have to make difficult decisions when resources are limited. It is important to understand which quality checks protect the most important information and to communicate the risks when an organization chooses to reduce oversight.
-
-I also learned that documenting accepted risks is part of responsible data management. A data curator should be able to explain what is being reduced, what protections remain, and what warning signs would require action. These are important skills when working with data that can affect people's opportunities and access to services.
+Another thing I learned is that documenting the risks that we have accepted is an important part of being a good data manager. As a data curator, I would need to be able to explain what aspects of QA we have reduced, what QA activities are left in place, and what warning signs indicate that we need to take action. All of these are important skills for working with data that can affect people’s opportunities and access to services.
